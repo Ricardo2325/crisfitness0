@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristian Rubio | Entrenador Personal en Tenerife | Nutrición Deportiva</title>
+  
+  <link rel="icon" type="image/png" href="img/crisftiness-logo.png">
+  <!-- Preconnect para Google Fonts (mejora performance) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Google Fonts - Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- SEO con palabras clave de TENERIFE -->
+  <meta name="description" content="Entrenador personal certificado en Tenerife con más de 6 años de experiencia. Planes personalizados de entrenamiento y nutrición deportiva. Transformación física real en Santa Cruz de Tenerife y toda Canarias.">
+  <meta name="keywords" content="entrenador personal Tenerife, entrenador personal online, nutrición deportiva Tenerife, transformación física Tenerife, fitness Tenerife, entrenador personal Santa Cruz, planes entrenamiento personalizados, Cristian Rubio Tejera, entrenador certificado Canarias, pérdida de peso Tenerife, ganar masa muscular">
+  
+  <!-- Open Graph para redes sociales -->
+  <meta property="og:title" content="Cristian Rubio | Entrenador Personal en Tenerife">
+  <meta property="og:description" content="Transforma tu cuerpo con planes personalizados de entrenamiento y nutrición deportiva en Tenerife">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/crisftiness-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css?v=7">
+</head>
+<body>
+  <!-- Barra de progreso -->
+  <div id="progress-bar"></div>
+
+  <!-- Loading Spinner -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header CON LOGO -->
+  <header>
+    <nav>
+      <a href="#inicio" class="logo">
+        <img src="img/crisftiness-logo.png" alt="CrisFitness - Entrenador Personal">
+      </a>
+      <div class="menu-toggle" 
+           role="button" 
+           aria-label="Menú de navegación"
+           aria-expanded="false"
+           tabindex="0">☰</div>
+      <ul id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre Mí</a></li>
+        <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#clientes">Transformaciones</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#planes">Planes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero reveal reveal-hero" id="inicio">
+    <div class="hero-content">
+      <h1>Transforma Tu Cuerpo</h1>
+      <p>Entrenamiento y nutrición diseñados para resultados reales</p>
+      <button class="btn main-cta" data-action="scroll-to-contact">EMPEZAR AHORA</button>
+
+      <div class="counters">
+        <div class="counter-box"><span class="counter" data-target="50">0</span>+ Clientes</div>
+        <div class="counter-box"><span class="counter" data-target="6">0</span>+ Años</div>
+        <div class="counter-box">Resultados Reales</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about reveal reveal-left" id="sobre-mi">
+    <h2>Sobre Mí</h2>
+
+    <div class="about-container-new">
+      <div class="about-grid-new">
+        <!-- Imagen SIN sombra naranja -->
+        <div class="about-image-new">
+          <img src="img/foto-ejemplo2.jpeg" alt="Cristian Rubio Tejera - Entrenador Personal" loading="lazy">
+        </div>
+
+        <!-- Contenido -->
+        <div class="about-content-new">
+          <h3 class="about-name-new">Cristian Rubio Tejera</h3>
+          <p class="about-role-new">Entrenador Personal Certificado en Tenerife</p>
+          
+          <p class="about-description-new">
+            Con más de 6 años de experiencia ayudando a personas a alcanzar sus metas fitness. 
+            Mi filosofía se basa en crear programas totalmente personalizados que se adapten a tu 
+            estilo de vida, objetivos y capacidades.
+          </p>
+          
+          <p class="about-description-new">
+            No creo en las soluciones genéricas. Cada persona es única y merece un plan diseñado 
+            específicamente para ella. Trabajaremos juntos para lograr la mejor versión de ti mismo.
+          </p>
+          
+          <h4 class="about-section-title-new">Estudios y certificaciones:</h4>
+          <ul class="about-list-new">
+            <li>Certificado de Acondicionamiento Físico</li>
+            <li>Nutrición Deportiva</li>
+            <li>+50 clientes satisfechos</li>
+            <li>Especialista en transformaciones corporales</li>
+          </ul>
+          
+          <!-- Mi Filosofía - Recuadro naranja -->
+          <div class="philosophy-box-new">
+            <h4 class="philosophy-title-new">Mi Filosofía:</h4>
+            <p class="philosophy-text-new">
+              Programas personalizados adaptados a tu estilo de vida, objetivos y capacidades. 
+              Sin fórmulas mágicas, solo trabajo constante y acompañamiento profesional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- METODOLOGÍA -->
+  <section class="metodologia reveal reveal-up" id="metodologia">
+    <h2>Metodología de Trabajo</h2>
+    <p class="metodologia-intro">
+      Un proceso probado en 3 pasos para conseguir tu transformación
+    </p>
+    
+    <div class="metodologia-grid">
+      <!-- Paso 1 -->
+      <div class="metodo-card reveal" data-delay="0">
+        <div class="metodo-number-circle">
+          <span>01</span>
+        </div>
+        <h3 class="metodo-title">Estudio Personal</h3>
+        <p class="metodo-subtitle">Evaluación completa de tu situación actual</p>
+        <div class="metodo-divider"></div>
+        <ul class="metodo-list">
+          <li>Objetivos y metas específicas</li>
+          <li>Mediciones corporales completas</li>
+          <li>Historial médico y alergias</li>
+          <li>Nivel de actividad física</li>
+          <li>Preferencias alimentarias</li>
+        </ul>
+      </div>
+
+      <!-- Paso 2 -->
+      <div class="metodo-card reveal" data-delay="150">
+        <div class="metodo-number-circle">
+          <span>02</span>
+        </div>
+        <h3 class="metodo-title">Plan Personalizado</h3>
+        <p class="metodo-subtitle">Diseño exclusivo adaptado a ti</p>
+        <div class="metodo-divider"></div>
+        <ul class="metodo-list">
+          <li>Rutina de entrenamiento progresiva</li>
+          <li>Plan nutricional detallado</li>
+          <li>Calendario semanal estructurado</li>
+          <li>Recetas y menús adaptados</li>
+          <li>Videos explicativos incluidos</li>
+        </ul>
+      </div>
+
+      <!-- Paso 3 -->
+      <div class="metodo-card reveal" data-delay="300">
+        <div class="metodo-number-circle">
+          <span>03</span>
+        </div>
+        <h3 class="metodo-title">Seguimiento Continuo</h3>
+        <p class="metodo-subtitle">Optimización constante de resultados</p>
+        <div class="metodo-divider"></div>
+        <ul class="metodo-list">
+          <li>Check-ins regulares programados</li>
+          <li>Análisis de mediciones corporales</li>
+          <li>Registro fotográfico de progreso</li>
+          <li>Ajustes del plan cuando necesario</li>
+          <li>Soporte directo ilimitado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES / TESTIMONIOS -->
+  <section class="clientes reveal reveal-up" id="clientes">
+    <h2>Transformaciones Reales</h2>
+    <p class="clientes-intro">
+      Clientes que confiaron en el proceso y consiguieron sus objetivos
+    </p>
+    
+    <!-- Primer Carrusel - Dirección derecha a izquierda -->
+    <div class="carousel-wrapper">
+      <div class="carousel-infinite" data-carousel-index="0">
+        <!-- Cliente 1 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">JM</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Jonathan Martín</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Estoy superrr contento con los resultados!! Perdí 5kg en 2 meses y ahora tengo más energía que nunca. Cristian es el mejor, te sigue de cerca y eso motiva un montón"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 2 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">CR</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Carlos Rodríguez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"No me lo esperaba pero funcionó de verdad! El seguimiento cada semana me ayudó un montón a no rendirme. Los resultados fueron mejores de lo que pensaba, muy recomendable"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 3 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">YG</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Yeray González</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Por fin aprendí a comer bien sin pasar hambre jajaja. Cristian te explica todo súper claro y se nota que sabe muchísimo. 100% recomendado si buscas resultados de verdad"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 4 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">MS</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">María Sánchez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Increíbleee!! Bajé de peso sin pasar nada de hambre, eso fue lo que más me sorprendió. Vale cada euro, en serio. Cambió mi vida totalmente"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 5 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">LM</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Luka Markez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Al principio no me lo creía pero conseguí mi objetivo! El plan se adapta a ti y no es imposible de seguir como otros que probé. Muy contento con todo"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 6 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">AD</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Airam Delgado</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Por fiiiin encontré algo que funciona para mí!! No es una dieta loca de esas, es algo que puedes mantener siempre. Llevo 4 meses y voy genial"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Segundo Carrusel - Dirección izquierda a derecha (INVERTIDO) -->
+    <div class="carousel-wrapper">
+      <div class="carousel-infinite carousel-reverse" data-carousel-index="1">
+        <!-- Cliente 7 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">AR</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Aythami Rodríguez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Probé como 3 gimnasios antes y nada... hasta que encontré a Cristian. El tío se adapta a tu horario y los planes son duros pero se pueden hacer. Muy contento!"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 8 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">IH</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Idaira Hernández</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"En 3 meses cambié totalmente!! La dieta personalizada fue clave, nada de pasar hambre ni cosas raras. Estoy súper feliz con los resultados"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 9 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">DG</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">David Gómez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Trabajo un montón y pensaba que no iba a poder pero Cristian se adapta perfectamente. Las rutinas son duras pero alcanzables. Muy satisfecho la verdad"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 10 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">NS</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Nayra Suárez</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Gané masa muscular sin pasarme con las pesas jajaja todo controlado y saludable. Lo mejor es que me responde por whatsapp super rápido cuando tengo dudas!"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 11 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">MH</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Miguel Hernández</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Me mandaba videos corrigiendo mi técnica y eso me ayudó un montón a no lesionarme. Se nota que controla, muy completo el servicio"</p>
+          </div>
+        </div>
+
+        <!-- Cliente 12 -->
+        <div class="testimonial-card">
+          <div class="verified-badge">✓</div>
+          <div class="testimonial-profile">
+            <div class="profile-circle">CT</div>
+            <div class="profile-info">
+              <h3 class="testimonial-name">Carmen Torres</h3>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-text">"6 meses constante!! Yo que nunca aguantaba nada jajaja. El plan personalizado marca toda la diferencia, no es como las dietas genéricas que no funcionan"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE RESEÑAS -->
+  <section class="review-form-section reveal reveal-up" id="resenas">
+    <div class="review-form-container">
+      <h2>Deja Tu Reseña</h2>
+      <p class="review-intro">¿Ya has trabajado conmigo? Me encantaría conocer tu experiencia</p>
+      
+      <div class="verification-notice">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <span>Tu reseña será publicada tras su verificación</span>
+      </div>
+
+      <form class="review-form" id="review-form" action="https://formspree.io/f/xgolveon" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="review-name">Nombre completo *</label>
+            <input type="text" id="review-name" name="nombre" placeholder="Tu nombre" required />
+          </div>
+
+          <div class="form-group">
+            <label for="review-email">Email *</label>
+            <input type="email" id="review-email" name="email" placeholder="tu@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Valoración *</label>
+          <div class="star-rating">
+            <input type="radio" id="star5" name="valoracion" value="5" required />
+            <label for="star5" class="star">★</label>
+            <input type="radio" id="star4" name="valoracion" value="4" />
+            <label for="star4" class="star">★</label>
+            <input type="radio" id="star3" name="valoracion" value="3" />
+            <label for="star3" class="star">★</label>
+            <input type="radio" id="star2" name="valoracion" value="2" />
+            <label for="star2" class="star">★</label>
+            <input type="radio" id="star1" name="valoracion" value="1" />
+            <label for="star1" class="star">★</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="review-plan">Plan contratado (opcional)</label>
+          <select id="review-plan" name="plan_contratado">
+            <option value="">Selecciona un plan</option>
+            <option value="mensual">Plan Mensual</option>
+            <option value="trimestral">Plan Trimestral</option>
+            <option value="semestral">Plan Semestral</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="review-text">Tu reseña *</label>
+          <textarea id="review-text" name="resena" placeholder="Cuéntanos tu experiencia trabajando conmigo..." rows="6" required></textarea>
+        </div>
+
+        <!-- Campo oculto para identificar que es una reseña -->
+        <input type="hidden" name="_subject" value="Nueva Reseña de Cliente" />
+        
+        <!-- Campo oculto honeypot para spam -->
+        <input type="text" name="_gotcha" style="display:none" />
+
+        <button type="submit" class="btn review-submit-btn">ENVIAR RESEÑA</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PLANES -->
+  <section class="plans reveal reveal-up" id="planes">
+    <h2>Plan de Entrenamiento y Nutrición</h2>
+    
+    <div class="single-plan-card">
+      <h3>Plan Personalizado</h3>
+      <p class="plan-description">Programa completo de entrenamiento y nutrición diseñado específicamente para ti</p>
+      
+      <ul class="plan-features">
+        <li>Entrenamiento personalizado (gimnasio o casa) con progresión</li>
+        <li>Dieta cerrada personalizada adaptada a tu objetivo</li>
+        <li>Revisión y ajustes 1 vez al mes (entreno + dieta)</li>
+        <li>Corrección de técnica por vídeo</li>
+        <li>Soporte por WhatsApp para dudas</li>
+      </ul>
+
+      <div class="plan-duration-selector">
+        <p class="duration-label">Elige la duración de tu plan:</p>
+        <div class="duration-options">
+          <div class="duration-option">
+            <div class="duration-title">1 Mes</div>
+            <button class="btn duration-btn" onclick="consultarPlan('Plan Mensual')">CONSULTAR</button>
+          </div>
+          <div class="duration-option">
+            <div class="duration-title">3 Meses</div>
+            <button class="btn duration-btn" onclick="consultarPlan('Plan Trimestral')">CONSULTAR</button>
+          </div>
+          <div class="duration-option">
+            <div class="duration-title">6 Meses</div>
+            <button class="btn duration-btn" onclick="consultarPlan('Plan Semestral')">CONSULTAR</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact reveal reveal-right" id="contacto">
+    <h2>Empieza Hoy</h2>
+    <form class="contact-form" id="contact-form" action="https://formspree.io/f/xgolveon" method="POST">
+      <label for="name" class="sr-only">Nombre</label>
+      <input type="text" id="name" name="name" placeholder="Nombre" required aria-required="true" />
+      
+      <label for="email" class="sr-only">Email</label>
+      <input type="email" id="email" name="email" placeholder="Email" required aria-required="true" />
+      
+      <label for="phone" class="sr-only">Teléfono</label>
+      <input type="tel" id="phone" name="phone" placeholder="Teléfono" />
+      
+      <label for="message" class="sr-only">Mensaje</label>
+      <textarea id="message" name="message" placeholder="Tu objetivo" aria-label="Tu objetivo"></textarea>
+      
+      <!-- Selector de Fecha y Horario -->
+      <div class="schedule-selector">
+        <label class="schedule-label">¿Cuándo prefieres que te contactemos?</label>
+        
+        <!-- Selector de Día -->
+        <div class="day-selector">
+          <button type="button" class="day-btn" data-day="lunes">Lunes</button>
+          <button type="button" class="day-btn" data-day="martes">Martes</button>
+          <button type="button" class="day-btn" data-day="miercoles">Miércoles</button>
+          <button type="button" class="day-btn" data-day="jueves">Jueves</button>
+          <button type="button" class="day-btn" data-day="viernes">Viernes</button>
+        </div>
+        
+        <!-- Selector de Horario -->
+        <div class="time-selector">
+          <button type="button" class="time-btn" data-time="mañana">
+            <span class="time-label">Mañana</span>
+            <span class="time-hours">9:00 - 14:00</span>
+          </button>
+          <button type="button" class="time-btn" data-time="tarde">
+            <span class="time-label">Tarde</span>
+            <span class="time-hours">14:00 - 20:00</span>
+          </button>
+        </div>
+        
+        <!-- Campo oculto para almacenar la selección -->
+        <input type="hidden" id="selected-schedule" name="horario_preferido" />
+      </div>
+      
+      <!-- Campo oculto honeypot para spam -->
+      <input type="text" name="_gotcha" style="display:none" />
+      
+      <button class="btn" type="submit">QUIERO MI PLAN</button>
+    </form>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq reveal reveal-up" id="faq">
+    <h2>Preguntas Frecuentes</h2>
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">¿Cuánto tiempo dura cada sesión?</button>
+        <div class="faq-answer">
+          <p>Las sesiones suelen durar entre 45 y 60 minutos, según el plan y tipo de entrenamiento.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Ofrecen asesoría nutricional online?</button>
+        <div class="faq-answer">
+          <p>Sí, todas las consultas nutricionales se realizan online y se adaptan a tus objetivos.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Puedo entrenar si tengo sobrepeso?</button>
+        <div class="faq-answer">
+          <p>Claro, todos los planes se adaptan a tu condición física inicial, garantizando seguridad y progresión.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Se puede cambiar la rutina semanalmente?</button>
+        <div class="faq-answer">
+          <p>Sí, según tu progreso y feedback, ajustamos la rutina cada semana o cada mes.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Los planes incluyen seguimiento psicológico o motivacional?</button>
+        <div class="faq-answer">
+          <p>Incluimos apoyo motivacional y orientación para mantener hábitos saludables.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Puedo suspender temporalmente mi plan?</button>
+        <div class="faq-answer">
+          <p>Sí, puedes pausar tu plan por motivos justificados y retomar cuando desees.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Qué pasa si no tengo equipo en casa?</button>
+        <div class="faq-answer">
+          <p>No hay problema, la mayoría de ejercicios se pueden realizar con el peso corporal o con material básico.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Se envían ejercicios en video o PDF?</button>
+        <div class="faq-answer">
+          <p>Todos los planes incluyen videos explicativos y PDFs con la rutina completa.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Puedo combinar mi plan con deportes que practico?</button>
+        <div class="faq-answer">
+          <p>Sí, adaptamos el plan para complementar cualquier deporte o actividad física que realices.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">¿Cómo contacto al entrenador si tengo dudas?</button>
+        <div class="faq-answer">
+          <p>Puedes comunicarte vía email, WhatsApp o plataforma incluida según tu plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre Mí</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#clientes">Transformaciones</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#planes">Planes</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-legal">
+      <a href="legal/aviso-legal.html">Aviso Legal</a>
+      <span>|</span>
+      <a href="legal/privacidad.html">Privacidad</a>
+      <span>|</span>
+      <a href="legal/cookies.html">Cookies</a>
+      <span>|</span>
+      <a href="legal/condiciones.html">Condiciones</a>
+      <span>|</span>
+      <a href="legal/cesion-imagen.html">Cesión de Imagen</a>
+    </div>
+    <p>&copy; 2026 Asesoría Cristian Rubio Tejera</p>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button id="back-to-top" aria-label="Volver arriba">↑</button>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/34646561619?text=Hola,%20quiero%20información%20sobre%20los%20planes" 
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-float"
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Banner de Cookies -->
+  <div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-content">
+      <p class="cookie-text">
+        Utilizamos cookies propias y de terceros para mejorar nuestros servicios. 
+        Si continúa navegando, consideramos que acepta su uso. 
+        <a href="legal/cookies.html" class="cookie-link">Más información</a>
+      </p>
+      <div class="cookie-buttons">
+        <button id="cookie-accept" class="cookie-btn accept">Aceptar</button>
+        <button id="cookie-reject" class="cookie-btn reject">Rechazar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js?v=12"></script>
+</body>
+</html>
